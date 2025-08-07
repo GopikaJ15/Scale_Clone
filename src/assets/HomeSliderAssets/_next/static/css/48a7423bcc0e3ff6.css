@@ -1,0 +1,112 @@
+.spinner_spinner-wrapper__0RvPt.spinner_center__T7OL4 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.spinner_spinner__IX1OF {
+    font-size: 20px;
+    position: relative;
+    display: inline-block;
+    width: 1em;
+    height: 1em
+}
+
+.spinner_spinner__IX1OF.spinner_sssm__9sxU_ {
+    font-size: 14px
+}
+
+.spinner_spinner__IX1OF.spinner_ssm__An_JO {
+    font-size: 16px
+}
+
+.spinner_spinner__IX1OF.spinner_md__VRV0D {
+    font-size: 30px
+}
+
+.spinner_spinner__IX1OF.spinner_lg__iqaA_ {
+    font-size: 40px
+}
+
+.spinner_spinner__IX1OF div {
+    position: absolute;
+    left: .4629em;
+    bottom: 0;
+    width: .074em;
+    height: .2777em;
+    border-radius: .5em;
+    background-color: transparent;
+    transform-origin: center -.2222em;
+    animation: spinner_spinner-fade__ulFUP 1s linear infinite
+}
+
+.spinner_spinner__IX1OF div:first-child {
+    animation-delay: 0s;
+    transform: rotate(0deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(2) {
+    animation-delay: 83ms;
+    transform: rotate(30deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(3) {
+    animation-delay: .166s;
+    transform: rotate(60deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(4) {
+    animation-delay: .249s;
+    transform: rotate(90deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(5) {
+    animation-delay: .332s;
+    transform: rotate(120deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(6) {
+    animation-delay: .415s;
+    transform: rotate(150deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(7) {
+    animation-delay: .498s;
+    transform: rotate(180deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(8) {
+    animation-delay: .581s;
+    transform: rotate(210deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(9) {
+    animation-delay: .664s;
+    transform: rotate(240deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(10) {
+    animation-delay: .747s;
+    transform: rotate(270deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(11) {
+    animation-delay: .83s;
+    transform: rotate(300deg)
+}
+
+.spinner_spinner__IX1OF div:nth-child(12) {
+    animation-delay: .913s;
+    transform: rotate(330deg)
+}
+
+@keyframes spinner_spinner-fade__ulFUP {
+    0% {
+        background-color: #69717d
+    }
+    to {
+        background-color: transparent
+    }
+}
